@@ -1,0 +1,7 @@
+Goodbooks-10k by Zygmunt Zając
+https://github.com/zygmuntz/goodbooks-10k
+The four original CSV files are supplied unchanged under the Creative Commons Attribution-ShareAlike 4.0 International License.
+https://creativecommons.org/licenses/by-sa/4.0/
+The derived catalog, genre mappings, aliases and data adaptations in this project are shared under the same license. Changes include selecting tags, normalizing features, mapping identifiers, selecting rating subsets, and computing aggregate statistics and co-occurrence counts. Enriched descriptions and page metadata: malcolmosh, Goodbooks-10k-extended, https://github.com/malcolmosh/goodbooks-10k-extended (CC BY-SA 4.0). The expansion combines Goodreads with Best Books Ever by Lorena Casanova Lozano and Sergio Costa Planells. Adaptations include joining by Goodreads and local IDs, cleaning descriptions, supplementing titles and notes, and translating excerpts. The adapted metadata is shared under CC BY-SA 4.0.
+Translation model: Helsinki-NLP/opus-mt-en-zh, https://huggingface.co/Helsinki-NLP/opus-mt-en-zh. Weights are not distributed.
+Cover illustrations and photographs remain the property of their respective rightsholders and are not covered by the metadata license. The repository excludes cached cover images and references remote covers from Goodreads, Amazon, Open Library and Google Books. Exact source addresses are indexed by book ID in artifacts/cover_sources.json. Review permissions before external redistribution or public use.

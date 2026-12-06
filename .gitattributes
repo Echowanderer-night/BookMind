@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv -text
+*.gz binary
+*.pt binary
+*.npz binary
+*.json -text
+*.ps1 text eol=crlf

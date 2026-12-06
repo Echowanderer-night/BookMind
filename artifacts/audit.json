@@ -1,0 +1,904 @@
+{
+  "users": 5301,
+  "total": 238545,
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "summary": {
+    "ItemCF": {
+      "ndcg": 0.44839881950588695,
+      "coverage": 0.4828222222222222,
+      "delta": 0.043427014522663586,
+      "ci": [
+        0.04148576616826881,
+        0.045262989498347415
+      ],
+      "better": 3868,
+      "worse": 1428,
+      "equal": 5
+    },
+    "NoShrink": {
+      "ndcg": 0.444985720837353,
+      "coverage": 0.5488666666666666,
+      "delta": 0.046840113191197616,
+      "ci": [
+        0.044748513058644204,
+        0.048853545894043074
+      ],
+      "better": 3891,
+      "worse": 1406,
+      "equal": 4
+    },
+    "Fixed": {
+      "ndcg": 0.4388703926287287,
+      "coverage": 0.5178666666666667,
+      "delta": 0.05295544139982193,
+      "ci": [
+        0.05071742883328388,
+        0.05499690766727479
+      ],
+      "better": 3924,
+      "worse": 1371,
+      "equal": 6
+    },
+    "Adaptive": {
+      "ndcg": 0.44031581808988474,
+      "coverage": 0.5252222222222223,
+      "delta": 0.05151001593866577,
+      "ci": [
+        0.04921867716070686,
+        0.0535971850541764
+      ],
+      "better": 3879,
+      "worse": 1417,
+      "equal": 5
+    },
+    "ByCount": {
+      "ndcg": 0.49182583402855057,
+      "coverage": 0.3930666666666667
+    }
+  },
+  "selected": "ByCount",
+  "cases": {
+    "1": [
+      {
+        "row": 14,
+        "likes": [
+          {
+            "id": 80,
+            "title": "小王子"
+          }
+        ],
+        "hidden": 94,
+        "methods": [
+          {
+            "weight": 0.85,
+            "ndcg": 0.45184593602045525,
+            "items": [
+              {
+                "id": 13,
+                "title": "1984",
+                "hit": false
+              },
+              {
+                "id": 2,
+                "title": "哈利·波特与魔法石",
+                "hit": true
+              },
+              {
+                "id": 14,
+                "title": "动物农场",
+                "hit": false
+              },
+              {
+                "id": 7,
+                "title": "霍比特人",
+                "hit": true
+              },
+              {
+                "id": 37,
+                "title": "狮子、女巫和魔衣橱",
+                "hit": true
+              },
+              {
+                "id": 59,
+                "title": "夏洛的网",
+                "hit": false
+              },
+              {
+                "id": 8,
+                "title": "麦田里的守望者",
+                "hit": false
+              },
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": true
+              },
+              {
+                "id": 28,
+                "title": "蝇王",
+                "hit": false
+              },
+              {
+                "id": 24,
+                "title": "哈利·波特与火焰杯",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "weight": 0.9,
+            "ndcg": 0.8205228949141826,
+            "items": [
+              {
+                "id": 2,
+                "title": "哈利·波特与魔法石",
+                "hit": true
+              },
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": true
+              },
+              {
+                "id": 13,
+                "title": "1984",
+                "hit": false
+              },
+              {
+                "id": 7,
+                "title": "霍比特人",
+                "hit": true
+              },
+              {
+                "id": 24,
+                "title": "哈利·波特与火焰杯",
+                "hit": true
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": true
+              },
+              {
+                "id": 1,
+                "title": "饥饿游戏",
+                "hit": true
+              },
+              {
+                "id": 14,
+                "title": "动物农场",
+                "hit": false
+              },
+              {
+                "id": 23,
+                "title": "哈利·波特与密室",
+                "hit": true
+              },
+              {
+                "id": 21,
+                "title": "哈利·波特与凤凰社",
+                "hit": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row": 146,
+        "likes": [
+          {
+            "id": 2,
+            "title": "哈利·波特与魔法石"
+          }
+        ],
+        "hidden": 79,
+        "methods": [
+          {
+            "weight": 0.8,
+            "ndcg": 0.23440650992329987,
+            "items": [
+              {
+                "id": 18,
+                "title": "哈利·波特与阿兹卡班的囚徒",
+                "hit": false
+              },
+              {
+                "id": 23,
+                "title": "哈利·波特与密室",
+                "hit": false
+              },
+              {
+                "id": 24,
+                "title": "哈利·波特与火焰杯",
+                "hit": false
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": true
+              },
+              {
+                "id": 27,
+                "title": "哈利·波特与混血王子",
+                "hit": false
+              },
+              {
+                "id": 21,
+                "title": "哈利·波特与凤凰社",
+                "hit": false
+              },
+              {
+                "id": 1,
+                "title": "饥饿游戏",
+                "hit": true
+              },
+              {
+                "id": 7,
+                "title": "霍比特人",
+                "hit": false
+              },
+              {
+                "id": 37,
+                "title": "狮子、女巫和魔衣橱",
+                "hit": true
+              },
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": false
+              }
+            ]
+          },
+          {
+            "weight": 0.9,
+            "ndcg": 0.18340980524840012,
+            "items": [
+              {
+                "id": 18,
+                "title": "哈利·波特与阿兹卡班的囚徒",
+                "hit": false
+              },
+              {
+                "id": 24,
+                "title": "哈利·波特与火焰杯",
+                "hit": false
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": true
+              },
+              {
+                "id": 23,
+                "title": "哈利·波特与密室",
+                "hit": false
+              },
+              {
+                "id": 27,
+                "title": "哈利·波特与混血王子",
+                "hit": false
+              },
+              {
+                "id": 21,
+                "title": "哈利·波特与凤凰社",
+                "hit": false
+              },
+              {
+                "id": 1,
+                "title": "饥饿游戏",
+                "hit": true
+              },
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": false
+              },
+              {
+                "id": 7,
+                "title": "霍比特人",
+                "hit": false
+              },
+              {
+                "id": 17,
+                "title": "饥饿游戏：燃烧的女孩",
+                "hit": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "row": 287,
+        "likes": [
+          {
+            "id": 94,
+            "title": "百年孤独"
+          },
+          {
+            "id": 59,
+            "title": "夏洛的网"
+          },
+          {
+            "id": 820,
+            "title": "长日将尽"
+          }
+        ],
+        "hidden": 74,
+        "methods": [
+          {
+            "weight": 0.75,
+            "ndcg": 0.4936790360674166,
+            "items": [
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": true
+              },
+              {
+                "id": 5,
+                "title": "了不起的盖茨比",
+                "hit": false
+              },
+              {
+                "id": 8,
+                "title": "麦田里的守望者",
+                "hit": true
+              },
+              {
+                "id": 10,
+                "title": "傲慢与偏见",
+                "hit": false
+              },
+              {
+                "id": 32,
+                "title": "人鼠之间",
+                "hit": true
+              },
+              {
+                "id": 102,
+                "title": "野兽国",
+                "hit": true
+              },
+              {
+                "id": 42,
+                "title": "小妇人",
+                "hit": false
+              },
+              {
+                "id": 14,
+                "title": "动物农场",
+                "hit": false
+              },
+              {
+                "id": 28,
+                "title": "蝇王",
+                "hit": false
+              },
+              {
+                "id": 15,
+                "title": "安妮日记",
+                "hit": false
+              }
+            ]
+          },
+          {
+            "weight": 0.9,
+            "ndcg": 0.5509662124799075,
+            "items": [
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": true
+              },
+              {
+                "id": 5,
+                "title": "了不起的盖茨比",
+                "hit": false
+              },
+              {
+                "id": 8,
+                "title": "麦田里的守望者",
+                "hit": true
+              },
+              {
+                "id": 10,
+                "title": "傲慢与偏见",
+                "hit": false
+              },
+              {
+                "id": 2,
+                "title": "哈利·波特与魔法石",
+                "hit": true
+              },
+              {
+                "id": 13,
+                "title": "1984",
+                "hit": false
+              },
+              {
+                "id": 14,
+                "title": "动物农场",
+                "hit": false
+              },
+              {
+                "id": 11,
+                "title": "追风筝的人",
+                "hit": true
+              },
+              {
+                "id": 32,
+                "title": "人鼠之间",
+                "hit": true
+              },
+              {
+                "id": 15,
+                "title": "安妮日记",
+                "hit": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row": 419,
+        "likes": [
+          {
+            "id": 42,
+            "title": "小妇人"
+          },
+          {
+            "id": 80,
+            "title": "小王子"
+          },
+          {
+            "id": 38,
+            "title": "时间旅行者的妻子"
+          }
+        ],
+        "hidden": 93,
+        "methods": [
+          {
+            "weight": 0.75,
+            "ndcg": 0.6563033086078546,
+            "items": [
+              {
+                "id": 10,
+                "title": "傲慢与偏见",
+                "hit": true
+              },
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": false
+              },
+              {
+                "id": 31,
+                "title": "相助",
+                "hit": false
+              },
+              {
+                "id": 11,
+                "title": "追风筝的人",
+                "hit": false
+              },
+              {
+                "id": 5,
+                "title": "了不起的盖茨比",
+                "hit": true
+              },
+              {
+                "id": 93,
+                "title": "秘密花园",
+                "hit": true
+              },
+              {
+                "id": 15,
+                "title": "安妮日记",
+                "hit": true
+              },
+              {
+                "id": 33,
+                "title": "艺伎回忆录",
+                "hit": true
+              },
+              {
+                "id": 43,
+                "title": "简·爱",
+                "hit": true
+              },
+              {
+                "id": 66,
+                "title": "飘",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "weight": 0.9,
+            "ndcg": 0.44519897452998813,
+            "items": [
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": false
+              },
+              {
+                "id": 10,
+                "title": "傲慢与偏见",
+                "hit": true
+              },
+              {
+                "id": 31,
+                "title": "相助",
+                "hit": false
+              },
+              {
+                "id": 11,
+                "title": "追风筝的人",
+                "hit": false
+              },
+              {
+                "id": 15,
+                "title": "安妮日记",
+                "hit": true
+              },
+              {
+                "id": 5,
+                "title": "了不起的盖茨比",
+                "hit": true
+              },
+              {
+                "id": 33,
+                "title": "艺伎回忆录",
+                "hit": true
+              },
+              {
+                "id": 43,
+                "title": "简·爱",
+                "hit": true
+              },
+              {
+                "id": 7,
+                "title": "霍比特人",
+                "hit": false
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "row": 1555,
+        "likes": [
+          {
+            "id": 57,
+            "title": "蜜蜂的秘密生活"
+          },
+          {
+            "id": 2,
+            "title": "哈利·波特与魔法石"
+          },
+          {
+            "id": 80,
+            "title": "小王子"
+          },
+          {
+            "id": 883,
+            "title": "The Blind Assassin"
+          },
+          {
+            "id": 100,
+            "title": "毒木圣经"
+          },
+          {
+            "id": 10,
+            "title": "傲慢与偏见"
+          },
+          {
+            "id": 11,
+            "title": "追风筝的人"
+          },
+          {
+            "id": 114,
+            "title": "Tuesdays with Morrie"
+          },
+          {
+            "id": 21,
+            "title": "哈利·波特与凤凰社"
+          },
+          {
+            "id": 67,
+            "title": "灿烂千阳"
+          }
+        ],
+        "hidden": 49,
+        "methods": [
+          {
+            "weight": 0.5,
+            "ndcg": 0.43735247915031,
+            "items": [
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": true
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": true
+              },
+              {
+                "id": 27,
+                "title": "哈利·波特与混血王子",
+                "hit": false
+              },
+              {
+                "id": 18,
+                "title": "哈利·波特与阿兹卡班的囚徒",
+                "hit": false
+              },
+              {
+                "id": 24,
+                "title": "哈利·波特与火焰杯",
+                "hit": false
+              },
+              {
+                "id": 31,
+                "title": "相助",
+                "hit": true
+              },
+              {
+                "id": 23,
+                "title": "哈利·波特与密室",
+                "hit": false
+              },
+              {
+                "id": 46,
+                "title": "大象的眼泪",
+                "hit": false
+              },
+              {
+                "id": 33,
+                "title": "艺伎回忆录",
+                "hit": false
+              },
+              {
+                "id": 42,
+                "title": "小妇人",
+                "hit": false
+              }
+            ]
+          },
+          {
+            "weight": 0.95,
+            "ndcg": 0.5067837010870873,
+            "items": [
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": true
+              },
+              {
+                "id": 31,
+                "title": "相助",
+                "hit": true
+              },
+              {
+                "id": 33,
+                "title": "艺伎回忆录",
+                "hit": false
+              },
+              {
+                "id": 18,
+                "title": "哈利·波特与阿兹卡班的囚徒",
+                "hit": false
+              },
+              {
+                "id": 24,
+                "title": "哈利·波特与火焰杯",
+                "hit": false
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": true
+              },
+              {
+                "id": 27,
+                "title": "哈利·波特与混血王子",
+                "hit": false
+              },
+              {
+                "id": 1,
+                "title": "饥饿游戏",
+                "hit": true
+              },
+              {
+                "id": 23,
+                "title": "哈利·波特与密室",
+                "hit": false
+              },
+              {
+                "id": 46,
+                "title": "大象的眼泪",
+                "hit": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "row": 2067,
+        "likes": [
+          {
+            "id": 1641,
+            "title": "Something Wicked This Way Comes (Green Town, #2)"
+          },
+          {
+            "id": 24,
+            "title": "哈利·波特与火焰杯"
+          },
+          {
+            "id": 65,
+            "title": "五号屠场"
+          },
+          {
+            "id": 18,
+            "title": "哈利·波特与阿兹卡班的囚徒"
+          },
+          {
+            "id": 10,
+            "title": "傲慢与偏见"
+          },
+          {
+            "id": 95,
+            "title": "道林·格雷的画像"
+          },
+          {
+            "id": 38,
+            "title": "时间旅行者的妻子"
+          },
+          {
+            "id": 2357,
+            "title": "The Botany of Desire: A Plant's-Eye View of the World"
+          },
+          {
+            "id": 2,
+            "title": "哈利·波特与魔法石"
+          },
+          {
+            "id": 101,
+            "title": "有一天我会说漂亮话"
+          }
+        ],
+        "hidden": 70,
+        "methods": [
+          {
+            "weight": 0.5,
+            "ndcg": 0.6745711375739728,
+            "items": [
+              {
+                "id": 27,
+                "title": "哈利·波特与混血王子",
+                "hit": true
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": true
+              },
+              {
+                "id": 23,
+                "title": "哈利·波特与密室",
+                "hit": false
+              },
+              {
+                "id": 21,
+                "title": "哈利·波特与凤凰社",
+                "hit": true
+              },
+              {
+                "id": 7,
+                "title": "霍比特人",
+                "hit": true
+              },
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": false
+              },
+              {
+                "id": 19,
+                "title": "魔戒：护戒使者",
+                "hit": false
+              },
+              {
+                "id": 28,
+                "title": "蝇王",
+                "hit": true
+              },
+              {
+                "id": 1,
+                "title": "饥饿游戏",
+                "hit": true
+              },
+              {
+                "id": 37,
+                "title": "狮子、女巫和魔衣橱",
+                "hit": false
+              }
+            ]
+          },
+          {
+            "weight": 0.95,
+            "ndcg": 0.6207622843987101,
+            "items": [
+              {
+                "id": 27,
+                "title": "哈利·波特与混血王子",
+                "hit": true
+              },
+              {
+                "id": 25,
+                "title": "哈利·波特与死亡圣器",
+                "hit": true
+              },
+              {
+                "id": 21,
+                "title": "哈利·波特与凤凰社",
+                "hit": true
+              },
+              {
+                "id": 23,
+                "title": "哈利·波特与密室",
+                "hit": false
+              },
+              {
+                "id": 4,
+                "title": "杀死一只知更鸟",
+                "hit": false
+              },
+              {
+                "id": 1,
+                "title": "饥饿游戏",
+                "hit": true
+              },
+              {
+                "id": 7,
+                "title": "霍比特人",
+                "hit": true
+              },
+              {
+                "id": 13,
+                "title": "1984",
+                "hit": false
+              },
+              {
+                "id": 5,
+                "title": "了不起的盖茨比",
+                "hit": false
+              },
+              {
+                "id": 8,
+                "title": "麦田里的守望者",
+                "hit": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

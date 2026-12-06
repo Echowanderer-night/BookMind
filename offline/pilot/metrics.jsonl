@@ -1,0 +1,38 @@
+{"file": "books", "sha256": "4d21d0e0433128657c752e3a3d0405ac0ec11675d6c70c64cb0abf4ab1acb76a"}
+{"file": "ratings", "sha256": "1ee8a97172bd6d97147a30d9cfb3029ac240bd27ba2aa9365981c051c65113f8"}
+{"file": "tags", "sha256": "87f316957564fa21c316a4f50afc87f07906f478f990eec027aaca00c536c449"}
+{"file": "book_tags", "sha256": "8ff2f0659be9ddbe10bf47ba33b5b69024f893f017ac665236f15bc97d862950"}
+{"books": 10000, "tags": 34252, "genres": 37, "covered": 10000, "language": {"eng": 6341, "en-US": 2070, "en-CA": 58, "": 1084, "spa": 20, "en-GB": 257, "fre": 25, "nl": 1, "ara": 64, "por": 6, "ger": 13, "nor": 3, "jpn": 7, "en": 4, "vie": 1, "ind": 21, "pol": 6, "tur": 1, "dan": 3, "fil": 2, "ita": 2, "per": 7, "swe": 1, "rum": 1, "mul": 1, "rus": 1}}
+{"rows": 5976479, "users": 53424, "duplicates": 0, "histogram": [0, 124195, 359257, 1370916, 2139018, 1983093], "positives": 4122111}
+{"users": [42739, 5342, 5343], "trainpos": 3299437, "train_books": 10000, "eligible_val": 5309, "sample": 500}
+{"support_p50_p80": [136.0, 345.0]}
+{"k": 1, "model": "Pop", "recall": 0.035892, "ndcg": 0.241441, "coverage": 0.0011, "tail_share": 0.0}
+{"k": 1, "model": "Content", "recall": 0.024603, "ndcg": 0.176919, "coverage": 0.3202, "tail_share": 0.6124}
+{"k": 1, "model": "CF", "recall": 0.046749, "ndcg": 0.30395, "coverage": 0.2245, "tail_share": 0.2436}
+{"k": 1, "model": "Fixed50", "recall": 0.041651, "ndcg": 0.27776, "coverage": 0.2561, "tail_share": 0.3176}
+{"k": 1, "model": "Fixed75", "recall": 0.044995, "ndcg": 0.294296, "coverage": 0.2377, "tail_share": 0.268}
+{"k": 1, "model": "Count", "recall": 0.036854, "ndcg": 0.249625, "coverage": 0.2821, "tail_share": 0.4074}
+{"k": 3, "model": "Pop", "recall": 0.036222, "ndcg": 0.244327, "coverage": 0.0012, "tail_share": 0.0}
+{"k": 3, "model": "Content", "recall": 0.032998, "ndcg": 0.216186, "coverage": 0.2824, "tail_share": 0.5482}
+{"k": 3, "model": "CF", "recall": 0.067242, "ndcg": 0.441519, "coverage": 0.1768, "tail_share": 0.1902}
+{"k": 3, "model": "Fixed50", "recall": 0.063838, "ndcg": 0.423634, "coverage": 0.2001, "tail_share": 0.2274}
+{"k": 3, "model": "Fixed75", "recall": 0.066706, "ndcg": 0.43902, "coverage": 0.1836, "tail_share": 0.2022}
+{"k": 3, "model": "Count", "recall": 0.063838, "ndcg": 0.423634, "coverage": 0.2001, "tail_share": 0.2274}
+{"k": 10, "model": "Pop", "recall": 0.037428, "ndcg": 0.253616, "coverage": 0.0013, "tail_share": 0.0}
+{"k": 10, "model": "Content", "recall": 0.038888, "ndcg": 0.244709, "coverage": 0.2282, "tail_share": 0.5256}
+{"k": 10, "model": "CF", "recall": 0.082415, "ndcg": 0.538859, "coverage": 0.1053, "tail_share": 0.0918}
+{"k": 10, "model": "Fixed50", "recall": 0.081498, "ndcg": 0.524914, "coverage": 0.1272, "tail_share": 0.1124}
+{"k": 10, "model": "Fixed75", "recall": 0.082624, "ndcg": 0.537391, "coverage": 0.1128, "tail_share": 0.1002}
+{"k": 10, "model": "Count", "recall": 0.082617, "ndcg": 0.537474, "coverage": 0.1117, "tail_share": 0.0986}
+{"first_book": "head", "model": "Pop", "users": 332, "ndcg": 0.270184}
+{"first_book": "head", "model": "Content", "users": 332, "ndcg": 0.172498}
+{"first_book": "head", "model": "CF", "users": 332, "ndcg": 0.318715}
+{"first_book": "head", "model": "Fixed50", "users": 332, "ndcg": 0.282397}
+{"first_book": "head", "model": "Fixed75", "users": 332, "ndcg": 0.306252}
+{"first_book": "head", "model": "Count", "users": 332, "ndcg": 0.246587}
+{"first_book": "tail", "model": "Pop", "users": 168, "ndcg": 0.184639}
+{"first_book": "tail", "model": "Content", "users": 168, "ndcg": 0.185657}
+{"first_book": "tail", "model": "CF", "users": 168, "ndcg": 0.274772}
+{"first_book": "tail", "model": "Fixed50", "users": 168, "ndcg": 0.268597}
+{"first_book": "tail", "model": "Fixed75", "users": 168, "ndcg": 0.270668}
+{"first_book": "tail", "model": "Count", "users": 168, "ndcg": 0.25563}
