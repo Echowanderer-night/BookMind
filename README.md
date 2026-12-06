@@ -15,7 +15,7 @@ cd BookMind
 python -m venv .venv
 ~~~
 
-Windows PowerShell 运行 ` .\\.venv\\Scripts\\Activate.ps1 `，macOS 或 Linux 运行 `source .venv/bin/activate`，再执行以下命令。
+Windows PowerShell 运行 `.\.venv\Scripts\Activate.ps1`，macOS 或 Linux 运行 `source .venv/bin/activate`，再执行以下命令。
 
 ~~~bash
 python -m pip install -r requirements.txt
